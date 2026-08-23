@@ -1,0 +1,29 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:              log_yield   R-squared:                       0.068
+Model:                            OLS   Adj. R-squared:                  0.067
+Method:                 Least Squares   F-statistic:                     316.8
+Date:                Sun, 23 Aug 2026   Prob (F-statistic):          1.39e-198
+Time:                        09:17:12   Log-Likelihood:                -19755.
+No. Observations:               13130   AIC:                         3.952e+04
+Df Residuals:                   13126   BIC:                         3.955e+04
+Df Model:                           3                                         
+Covariance Type:            nonrobust                                         
+==================================================================================
+                     coef    std err          t      P>|t|      [0.025      0.975]
+----------------------------------------------------------------------------------
+Intercept         10.0679      0.050    202.061      0.000       9.970      10.166
+rainfall           0.0001   1.41e-05     10.082      0.000       0.000       0.000
+temp              -0.0148      0.002     -8.896      0.000      -0.018      -0.012
+log_pesticides     0.0885      0.004     21.847      0.000       0.081       0.096
+==============================================================================
+Omnibus:                       31.122   Durbin-Watson:                   0.145
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               31.250
+Skew:                          -0.116   Prob(JB):                     1.64e-07
+Kurtosis:                       2.941   Cond. No.                     7.23e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 7.23e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.
