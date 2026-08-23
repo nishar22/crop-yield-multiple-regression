@@ -56,7 +56,6 @@ Where:
 
 ```text
 ├── crop_yield_regression_report.pdf   # Complete published 3-page PDF report
-├── report.html                        # HTML source template for PDF compilation
 ├── figures/                           # Generated analytical visual plots
 │   ├── dist_yield_climate.png         # Distribution of target & climate variables
 │   ├── dist_pesticides.png            # Pesticide log transformation distributions
@@ -87,7 +86,4 @@ Where:
    pip install -r requirements.txt
    ```
 
-3. **Generate the PDF Report:**
-   ```bash
-   python report_generator.py
-   ```
+
